@@ -1,0 +1,6860 @@
+***************************************************************
+*                                                             *
+* Copyright Hikvision Digital Technology Co., Ltd.            *
+*                                                             *
+***************************************************************
+
+513 logs output
+
+
+User: admin Date:04/12/2026 Time: 14:37:52 made video export from device 0820260423CCRRGT5265479WCVU
+
+
+----------------------------
+1     2026-11-20 09:00:08
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+2     2026-11-20 09:00:08
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+3     2026-11-20 09:00:10
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+4     2026-11-20 09:00:17
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+5     2026-11-20 09:00:18
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+6     2026-11-20 09:00:18
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+7     2026-11-20 09:00:25
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+8     2026-11-20 09:00:33
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+9     2026-11-20 09:00:40
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+10    2026-11-20 09:00:40
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+11    2026-11-20 09:00:41
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+12    2026-11-20 09:00:47
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+13    2026-11-20 09:00:48
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+14    2026-11-20 09:00:48
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+15    2026-11-20 09:00:56
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+16    2026-11-20 09:01:04
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+17    2026-11-20 09:01:11
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+18    2026-11-20 09:01:11
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+19    2026-11-20 09:01:12
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+20    2026-11-20 09:01:18
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+21    2026-11-20 09:01:19
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+22    2026-11-20 09:01:19
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+23    2026-11-20 09:01:26
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+24    2026-11-20 09:01:35
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+25    2026-11-20 09:01:41
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+26    2026-11-20 09:01:42
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+27    2026-11-20 09:01:42
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+28    2026-11-20 09:01:48
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+29    2026-11-20 09:01:49
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+30    2026-11-20 09:01:49
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+31    2026-11-20 09:01:57
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+32    2026-11-20 09:02:06
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+33    2026-11-20 09:02:11
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+34    2026-11-20 09:02:14
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+35    2026-11-20 09:02:14
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+36    2026-11-20 09:02:19
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+37    2026-11-20 09:02:21
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+38    2026-11-20 09:02:21
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+39    2026-11-20 09:02:29
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+40    2026-11-20 09:02:38
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+41    2026-11-20 09:02:42
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+42    2026-11-20 09:02:44
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+43    2026-11-20 09:02:46
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+44    2026-11-20 09:02:49
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+45    2026-11-20 09:02:51
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+46    2026-11-20 09:02:53
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+47    2026-11-20 09:03:00
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+48    2026-11-20 09:03:09
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+49    2026-11-20 09:03:13
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+50    2026-11-20 09:03:15
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+51    2026-11-20 09:03:15
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+52    2026-11-20 09:03:20
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+53    2026-11-20 09:03:22
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+54    2026-11-20 09:03:24
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+55    2026-11-20 09:03:31
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+56    2026-11-20 09:03:39
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+57    2026-11-20 09:03:43
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+58    2026-11-20 09:03:45
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+59    2026-11-20 09:03:45
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+60    2026-11-20 09:03:51
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+61    2026-11-20 09:03:52
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+62    2026-11-20 09:03:54
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+63    2026-11-20 09:04:01
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+64    2026-11-20 09:04:10
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+65    2026-11-20 09:04:13
+----------------------------
+Major Type: Information
+Minor Type: System Running Status
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: N/A
+
+D1 Len: 141595600 R: 187864 W: 585384 Time: 20-11-2026 09:04:13
+D2 Len: 201421604 R: 2505916 W: 3123724 Time: 20-11-2026 09:04:13
+D3 Len: 201333836 R: 1929208 W: 2556220 Time: 20-11-2026 09:04:13
+D4 Len: 201139728 R: 2342672 W: 2912392 Time: 20-11-2026 09:04:13
+D5 Len: 0 R: 553648128 W: 4110879232 Time: 01-01-1970 00:00:00
+D6 Len: 0 R: 553648128 W: 4110879232 Time: 01-01-1970 00:00:00
+D7 Len: 0 R: 67108864 W: 33554432 Time: 01-01-1970 00:00:00
+D8 Len: 0 R: 33554432 W: 33554432 Time: 01-01-1970 00:00:00
+
+
+
+----------------------------
+66    2026-11-20 09:04:13
+----------------------------
+Major Type: Information
+Minor Type: System Running Status
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: N/A
+
+DSP Exception Info Idx 0 (Format wIdxNotUpTime;lostPacket;streamOverCnt;fileRecOverCnt;dspToAppOver;streamType;dspErrStatus)
+DSP Chan 0:65534 ;0 ;0 ;180 ;0 ;0xaa ;0 ;
+DSP Chan 1:65535 ;0 ;0 ;2395 ;0 ;0xaa ;0 ;
+DSP Chan 2:65534 ;0 ;0 ;6670 ;0 ;0xaa ;0 ;
+DSP Chan 3:0 ;0 ;0 ;6254 ;0 ;0xaa ;0 ;
+DSP Chan 4:0 ;0 ;0 ;0 ;0 ;0x00 ;0 ;
+DSP Chan 5:0 ;0 ;0 ;0 ;0 ;0x00 ;0 ;
+DSP Chan 6:0 ;0 ;0 ;0 ;0 ;0x00 ;0 ;
+DSP Chan 7:0 ;0 ;0 ;0 ;0 ;0x00 ;0 ;
+
+
+
+----------------------------
+67    2026-11-20 09:04:13
+----------------------------
+Major Type: Information
+Minor Type: System Running Status
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: N/A
+
+System status: 2
+User: 0%
+Sys: 4%
+Iowait: 0%
+Soft: 4%
+Idle: 90%
+Total memory: 604.24MB
+Free memory: 347.17MB
+Buffer: 28KB
+Cached: 0KB
+Main output: HDMI(2)
+Main output status: 11
+Main output screen-division: 0
+Enable main output screensaver: 1
+Aux output: None(-1)
+Aux output status: 0
+Aux output screen-division: 0
+Enable Aux output  screensaver: 1
+Current output: 2
+Motherboard temperature: 127
+DSP status: 
+CPU Temperature: 0
+Flash write frequency: 0
+
+
+
+----------------------------
+68    2026-11-20 09:04:14
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+69    2026-11-20 09:04:16
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+70    2026-11-20 09:04:16
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+71    2026-11-20 09:04:21
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+72    2026-11-20 09:04:24
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+73    2026-11-20 09:04:25
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+74    2026-11-20 09:04:33
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+75    2026-11-20 09:04:40
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+76    2026-11-20 09:04:44
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+77    2026-11-20 09:04:47
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+78    2026-11-20 09:04:47
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+79    2026-11-20 09:04:52
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+80    2026-11-20 09:04:54
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+81    2026-11-20 09:04:56
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+82    2026-11-20 09:05:03
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+83    2026-11-20 09:05:11
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+84    2026-11-20 09:05:16
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+85    2026-11-20 09:05:18
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+86    2026-11-20 09:05:18
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+87    2026-11-20 09:05:23
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+88    2026-11-20 09:05:25
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+89    2026-11-20 09:05:27
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+90    2026-11-20 09:05:34
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+91    2026-11-20 09:05:42
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+92    2026-11-20 09:05:46
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+93    2026-11-20 09:05:48
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+94    2026-11-20 09:05:48
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+95    2026-11-20 09:05:54
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+96    2026-11-20 09:05:55
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+97    2026-11-20 09:05:57
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+98    2026-11-20 09:06:04
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+99    2026-11-20 09:06:12
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+100   2026-11-20 09:06:18
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+101   2026-11-20 09:06:18
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+102   2026-11-20 09:06:19
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+103   2026-11-20 09:06:25
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+104   2026-11-20 09:06:26
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+105   2026-11-20 09:06:28
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+106   2026-11-20 09:06:36
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+107   2026-11-20 09:06:42
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+108   2026-11-20 09:06:48
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+109   2026-11-20 09:06:49
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+110   2026-11-20 09:06:49
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+111   2026-11-20 09:06:55
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+112   2026-11-20 09:06:56
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+113   2026-11-20 09:06:58
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+114   2026-11-20 09:07:06
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+115   2026-11-20 09:07:13
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+116   2026-11-20 09:07:19
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+117   2026-11-20 09:07:19
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+118   2026-11-20 09:07:19
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+119   2026-11-20 09:07:26
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+120   2026-11-20 09:07:26
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+121   2026-11-20 09:07:29
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+122   2026-11-20 09:07:35
+----------------------------
+Major Type: Information
+Minor Type: System Running Status
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: N/A
+
+chan,chanType,recType,Stat,overflow,recordCommand,bPause,bSwitch,Online,Disk
+1,2,0,1,0,0,0,0,ON,/dev/h_sda
+2,2,0,1,0,0,0,0,ON,/dev/h_sda
+3,2,0,1,0,0,0,0,ON,/dev/h_sda
+4,2,0,1,0,0,0,0,ON,/dev/h_sda
+1,2,1,1,0,5,0,0,ON,/dev/h_sda
+2,2,1,1,0,5,0,0,ON,/dev/h_sda
+3,2,1,1,0,5,0,0,ON,/dev/h_sda
+4,2,1,1,0,5,0,0,ON,/dev/h_sda
+1,2,6,1,0,0,0,0,ON,/dev/h_sda
+2,2,6,1,0,0,0,0,ON,/dev/h_sda
+3,2,6,1,0,0,0,0,ON,/dev/h_sda
+4,2,6,1,0,0,0,0,ON,/dev/h_sda
+1,1,4098,1,0,0,0,0,OFF,/dev/h_sda
+1,1,4099,1,0,0,0,0,OFF,/dev/h_sda
+
+
+
+----------------------------
+123   2026-11-20 09:07:36
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+124   2026-11-20 09:07:43
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+125   2026-11-20 09:07:49
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+126   2026-11-20 09:07:49
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+127   2026-11-20 09:07:50
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+128   2026-11-20 09:07:56
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+129   2026-11-20 09:07:57
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+130   2026-11-20 09:08:00
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+131   2026-11-20 09:08:08
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+132   2026-11-20 09:08:14
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+133   2026-11-20 09:08:20
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+134   2026-11-20 09:08:20
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+135   2026-11-20 09:08:22
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+136   2026-11-20 09:08:27
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+137   2026-11-20 09:08:27
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+138   2026-11-20 09:08:32
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+139   2026-11-20 09:08:40
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+140   2026-11-20 09:08:45
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+141   2026-11-20 09:08:50
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+142   2026-11-20 09:08:51
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+143   2026-11-20 09:08:51
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+144   2026-11-20 09:08:57
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+145   2026-11-20 09:08:58
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+146   2026-11-20 09:09:03
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+147   2026-11-20 09:09:10
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+148   2026-11-20 09:09:16
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+149   2026-11-20 09:09:20
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+150   2026-11-20 09:09:21
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+151   2026-11-20 09:09:23
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+152   2026-11-20 09:09:27
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+153   2026-11-20 09:09:28
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+154   2026-11-20 09:09:33
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+155   2026-11-20 09:09:40
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+156   2026-11-20 09:09:46
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+157   2026-11-20 09:09:51
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+158   2026-11-20 09:09:51
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+159   2026-11-20 09:09:52
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+160   2026-11-20 09:09:58
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+161   2026-11-20 09:09:59
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+162   2026-11-20 09:10:04
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+163   2026-11-20 09:10:12
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+164   2026-11-20 09:10:17
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+165   2026-11-20 09:10:21
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+166   2026-11-20 09:10:22
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+167   2026-11-20 09:10:25
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+168   2026-11-20 09:10:28
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+169   2026-11-20 09:10:29
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+170   2026-11-20 09:10:35
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+171   2026-11-20 09:10:42
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+172   2026-11-20 09:10:44
+----------------------------
+Major Type: Information
+Minor Type: System Running Status
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: N/A
+
+Chan[1][VIDEO] time[2026-11-20 09:10:44] cost[6282 s] Opt[FINALIZE_FILE] Status[-17] bFinal[1] HdNo[1] FileNo[66] SegNo[0] eT[2026-11-20 09:10:44]
+
+
+
+----------------------------
+173   2026-11-20 09:10:44
+----------------------------
+Major Type: Information
+Minor Type: System Running Status
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: N/A
+
+Chan[1][VIDEO] time[2026-11-20 09:10:44] cost[0 s] Opt[ALLOC_FILE] Status[1] HdNo[1] FileNo[69] SegNo[0]
+
+
+
+----------------------------
+174   2026-11-20 09:10:44
+----------------------------
+Major Type: Information
+Minor Type: System Running Status
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: N/A
+
+Chan[1][VIDEO] time[2026-11-20 09:10:44] cost[0 s] Opt[FIRST_KEY] FirstKey[2026-11-20 09:10:44] LastKey[1970-01-01 00:00:00] bCpLastKey[0] IFrames[1]
+
+
+
+----------------------------
+175   2026-11-20 09:10:48
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+176   2026-11-20 09:10:52
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+177   2026-11-20 09:10:52
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+178   2026-11-20 09:10:55
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+179   2026-11-20 09:11:00
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+180   2026-11-20 09:11:00
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+181   2026-11-20 09:11:06
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+182   2026-11-20 09:11:14
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+183   2026-11-20 09:11:18
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+184   2026-11-20 09:11:23
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+185   2026-11-20 09:11:23
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+186   2026-11-20 09:11:26
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+187   2026-11-20 09:11:30
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+188   2026-11-20 09:11:30
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+189   2026-11-20 09:11:50
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+190   2026-11-20 09:11:54
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+191   2026-11-20 09:11:54
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+192   2026-11-20 09:11:57
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+193   2026-11-20 09:12:01
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+194   2026-11-20 09:12:01
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+195   2026-11-20 09:12:20
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+196   2026-11-20 09:12:24
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+197   2026-11-20 09:12:24
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+198   2026-11-20 09:12:27
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+199   2026-11-20 09:12:31
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+200   2026-11-20 09:12:32
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+201   2026-11-20 09:12:40
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+202   2026-11-20 09:12:47
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+203   2026-11-20 09:12:51
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+204   2026-11-20 09:12:55
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+205   2026-11-20 09:12:56
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+206   2026-11-20 09:12:58
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+207   2026-11-20 09:13:02
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+208   2026-11-20 09:13:03
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+209   2026-11-20 09:13:10
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+210   2026-11-20 09:13:17
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+211   2026-11-20 09:13:21
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+212   2026-11-20 09:13:25
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+213   2026-11-20 09:13:26
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+214   2026-11-20 09:13:27
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+215   2026-11-20 09:13:33
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+216   2026-11-20 09:13:34
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+217   2026-11-20 09:13:41
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+218   2026-11-20 09:13:49
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+219   2026-11-20 09:13:51
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+220   2026-11-20 09:13:56
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+221   2026-11-20 09:13:58
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+222   2026-11-20 09:13:59
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+223   2026-11-20 09:14:03
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+224   2026-11-20 09:14:06
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+225   2026-11-20 09:14:12
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+226   2026-11-20 09:14:13
+----------------------------
+Major Type: Information
+Minor Type: System Running Status
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: N/A
+
+D1 Len: 162680520 R: 3475520 W: 3882352 Time: 20-11-2026 09:14:13
+D2 Len: 201349968 R: 2513704 W: 3147100 Time: 20-11-2026 09:14:13
+D3 Len: 201309264 R: 1846084 W: 2538892 Time: 20-11-2026 09:14:13
+D4 Len: 201233788 R: 2188832 W: 2819588 Time: 20-11-2026 09:14:13
+D5 Len: 0 R: 553648128 W: 4110879232 Time: 01-01-1970 00:00:00
+D6 Len: 0 R: 553648128 W: 4110879232 Time: 01-01-1970 00:00:00
+D7 Len: 0 R: 67108864 W: 33554432 Time: 01-01-1970 00:00:00
+D8 Len: 0 R: 33554432 W: 33554432 Time: 01-01-1970 00:00:00
+
+
+
+----------------------------
+227   2026-11-20 09:14:13
+----------------------------
+Major Type: Information
+Minor Type: System Running Status
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: N/A
+
+DSP Exception Info Idx 0 (Format wIdxNotUpTime;lostPacket;streamOverCnt;fileRecOverCnt;dspToAppOver;streamType;dspErrStatus)
+DSP Chan 0:65534 ;0 ;0 ;180 ;0 ;0xaa ;0 ;
+DSP Chan 1:65535 ;0 ;0 ;2395 ;0 ;0xaa ;0 ;
+DSP Chan 2:65534 ;0 ;0 ;6670 ;0 ;0xaa ;0 ;
+DSP Chan 3:0 ;0 ;0 ;6254 ;0 ;0xaa ;0 ;
+DSP Chan 4:0 ;0 ;0 ;0 ;0 ;0x00 ;0 ;
+DSP Chan 5:0 ;0 ;0 ;0 ;0 ;0x00 ;0 ;
+DSP Chan 6:0 ;0 ;0 ;0 ;0 ;0x00 ;0 ;
+DSP Chan 7:0 ;0 ;0 ;0 ;0 ;0x00 ;0 ;
+
+
+
+----------------------------
+228   2026-11-20 09:14:13
+----------------------------
+Major Type: Information
+Minor Type: System Running Status
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: N/A
+
+System status: 2
+User: 0%
+Sys: 0%
+Iowait: 0%
+Soft: 0%
+Idle: 100%
+Total memory: 604.24MB
+Free memory: 347.18MB
+Buffer: 24KB
+Cached: 0KB
+Main output: HDMI(2)
+Main output status: 11
+Main output screen-division: 0
+Enable main output screensaver: 1
+Aux output: None(-1)
+Aux output status: 0
+Aux output screen-division: 0
+Enable Aux output  screensaver: 1
+Current output: 2
+Motherboard temperature: 127
+DSP status: 
+CPU Temperature: 0
+Flash write frequency: 0
+
+
+
+----------------------------
+229   2026-11-20 09:14:19
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+230   2026-11-20 09:14:22
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+231   2026-11-20 09:14:27
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+232   2026-11-20 09:14:28
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+233   2026-11-20 09:14:28
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+234   2026-11-20 09:14:34
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+235   2026-11-20 09:14:35
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+236   2026-11-20 09:14:43
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+237   2026-11-20 09:14:51
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+238   2026-11-20 09:14:52
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+239   2026-11-20 09:14:57
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+240   2026-11-20 09:14:59
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+241   2026-11-20 09:14:59
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+242   2026-11-20 09:15:04
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+243   2026-11-20 09:15:06
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+244   2026-11-20 09:15:14
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+245   2026-11-20 09:15:21
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+246   2026-11-20 09:15:23
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+247   2026-11-20 09:15:28
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+248   2026-11-20 09:15:29
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+249   2026-11-20 09:15:31
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+250   2026-11-20 09:15:35
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+251   2026-11-20 09:15:36
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+252   2026-11-20 09:15:45
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+253   2026-11-20 09:15:52
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+254   2026-11-20 09:15:54
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+255   2026-11-20 09:15:58
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+256   2026-11-20 09:16:00
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+257   2026-11-20 09:16:00
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+258   2026-11-20 09:16:05
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+259   2026-11-20 09:16:07
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+260   2026-11-20 09:16:15
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+261   2026-11-20 09:16:22
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+262   2026-11-20 09:16:24
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+263   2026-11-20 09:16:29
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+264   2026-11-20 09:16:30
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+265   2026-11-20 09:16:31
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+266   2026-11-20 09:16:37
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+267   2026-11-20 09:16:38
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+268   2026-11-20 09:16:45
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+269   2026-11-20 09:16:52
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+270   2026-11-20 09:16:56
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+271   2026-11-20 09:17:00
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+272   2026-11-20 09:17:02
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+273   2026-11-20 09:17:02
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+274   2026-11-20 09:17:08
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+275   2026-11-20 09:17:09
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+276   2026-11-20 09:17:16
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+277   2026-11-20 09:17:24
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+278   2026-11-20 09:17:26
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+279   2026-11-20 09:17:32
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+280   2026-11-20 09:17:32
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+281   2026-11-20 09:17:33
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+282   2026-11-20 09:17:36
+----------------------------
+Major Type: Information
+Minor Type: System Running Status
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: N/A
+
+chan,chanType,recType,Stat,overflow,recordCommand,bPause,bSwitch,Online,Disk
+1,2,0,1,0,0,0,0,ON,/dev/h_sda
+2,2,0,1,0,0,0,0,ON,/dev/h_sda
+3,2,0,1,0,0,0,0,ON,/dev/h_sda
+4,2,0,1,0,0,0,0,ON,/dev/h_sda
+1,2,1,1,0,5,0,0,ON,/dev/h_sda
+2,2,1,1,0,5,0,0,ON,/dev/h_sda
+3,2,1,1,0,5,0,0,ON,/dev/h_sda
+4,2,1,1,0,5,0,0,ON,/dev/h_sda
+1,2,6,1,0,0,0,0,ON,/dev/h_sda
+2,2,6,1,0,0,0,0,ON,/dev/h_sda
+3,2,6,1,0,0,0,0,ON,/dev/h_sda
+4,2,6,1,0,0,0,0,ON,/dev/h_sda
+1,1,4098,1,0,0,0,0,OFF,/dev/h_sda
+1,1,4099,1,0,0,0,0,OFF,/dev/h_sda
+
+
+
+----------------------------
+283   2026-11-20 09:17:39
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+284   2026-11-20 09:17:40
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+285   2026-11-20 09:17:47
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+286   2026-11-20 09:17:54
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+287   2026-11-20 09:17:58
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+288   2026-11-20 09:18:02
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+289   2026-11-20 09:18:04
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+290   2026-11-20 09:18:06
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+291   2026-11-20 09:18:09
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+292   2026-11-20 09:18:11
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+293   2026-11-20 09:18:17
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+294   2026-11-20 09:18:25
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+295   2026-11-20 09:18:29
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+296   2026-11-20 09:18:33
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+297   2026-11-20 09:18:34
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+298   2026-11-20 09:18:36
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+299   2026-11-20 09:18:40
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+300   2026-11-20 09:18:41
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+301   2026-11-20 09:18:48
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+302   2026-11-20 09:18:56
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+303   2026-11-20 09:19:00
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+304   2026-11-20 09:19:03
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+305   2026-11-20 09:19:05
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+306   2026-11-20 09:19:08
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+307   2026-11-20 09:19:10
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+308   2026-11-20 09:19:13
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+309   2026-11-20 09:19:19
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+310   2026-11-20 09:19:27
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+311   2026-11-20 09:19:31
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+312   2026-11-20 09:19:34
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+313   2026-11-20 09:19:36
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+314   2026-11-20 09:19:38
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+315   2026-11-20 09:19:42
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+316   2026-11-20 09:19:43
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+317   2026-11-20 09:19:50
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+318   2026-11-20 09:19:58
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+319   2026-11-20 09:20:01
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+320   2026-11-20 09:20:04
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+321   2026-11-20 09:20:07
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+322   2026-11-20 09:20:09
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+323   2026-11-20 09:20:11
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+324   2026-11-20 09:20:14
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+325   2026-11-20 09:20:21
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+326   2026-11-20 09:20:28
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+327   2026-11-20 09:20:33
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+328   2026-11-20 09:20:35
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+329   2026-11-20 09:20:37
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+330   2026-11-20 09:20:40
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+331   2026-11-20 09:20:42
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+332   2026-11-20 09:20:44
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+333   2026-11-20 09:20:52
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+334   2026-11-20 09:21:00
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+335   2026-11-20 09:21:03
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+336   2026-11-20 09:21:05
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+337   2026-11-20 09:21:07
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+338   2026-11-20 09:21:10
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+339   2026-11-20 09:21:13
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+340   2026-11-20 09:21:15
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+341   2026-11-20 09:21:23
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+342   2026-11-20 09:21:30
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+343   2026-11-20 09:21:34
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+344   2026-11-20 09:21:37
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+345   2026-11-20 09:21:39
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+346   2026-11-20 09:21:42
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+347   2026-11-20 09:21:44
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+348   2026-11-20 09:21:46
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+349   2026-11-20 09:21:54
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+350   2026-11-20 09:22:02
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+351   2026-11-20 09:22:04
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+352   2026-11-20 09:22:08
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+353   2026-11-20 09:22:09
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+354   2026-11-20 09:22:11
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+355   2026-11-20 09:22:11
+----------------------------
+Major Type: Information
+Minor Type: System Running Status
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: N/A
+
+Chan[3][VIDEO] time[2026-11-20 09:22:11] cost[3274 s] Opt[FINALIZE_FILE] Status[-17] bFinal[1] HdNo[1] FileNo[68] SegNo[0] eT[2026-11-20 09:22:11]
+
+
+
+----------------------------
+356   2026-11-20 09:22:11
+----------------------------
+Major Type: Information
+Minor Type: System Running Status
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: N/A
+
+Chan[3][VIDEO] time[2026-11-20 09:22:11] cost[0 s] Opt[ALLOC_FILE] Status[1] HdNo[1] FileNo[71] SegNo[0]
+
+
+
+----------------------------
+357   2026-11-20 09:22:11
+----------------------------
+Major Type: Information
+Minor Type: System Running Status
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: N/A
+
+Chan[3][VIDEO] time[2026-11-20 09:22:11] cost[0 s] Opt[FIRST_KEY] FirstKey[2026-11-20 09:22:11] LastKey[1970-01-01 00:00:00] bCpLastKey[0] IFrames[1]
+
+
+
+----------------------------
+358   2026-11-20 09:22:15
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+359   2026-11-20 09:22:16
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+360   2026-11-20 09:22:25
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+361   2026-11-20 09:22:32
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+362   2026-11-20 09:22:35
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+363   2026-11-20 09:22:38
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+364   2026-11-20 09:22:40
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+365   2026-11-20 09:22:41
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+366   2026-11-20 09:22:46
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+367   2026-11-20 09:22:48
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+368   2026-11-20 09:22:56
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+369   2026-11-20 09:23:03
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+370   2026-11-20 09:23:05
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+371   2026-11-20 09:23:09
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+372   2026-11-20 09:23:11
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+373   2026-11-20 09:23:11
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+374   2026-11-20 09:23:16
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+375   2026-11-20 09:23:19
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+376   2026-11-20 09:23:26
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+377   2026-11-20 09:23:33
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+378   2026-11-20 09:23:36
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+379   2026-11-20 09:23:39
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+380   2026-11-20 09:23:43
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+381   2026-11-20 09:23:43
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+382   2026-11-20 09:23:47
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+383   2026-11-20 09:23:51
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+384   2026-11-20 09:23:56
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+385   2026-11-20 09:24:04
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+386   2026-11-20 09:24:06
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+387   2026-11-20 09:24:11
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+388   2026-11-20 09:24:13
+----------------------------
+Major Type: Information
+Minor Type: System Running Status
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: N/A
+
+D1 Len: 200796932 R: 2917088 W: 3352692 Time: 20-11-2026 09:24:13
+D2 Len: 201390004 R: 2583092 W: 3210512 Time: 20-11-2026 09:24:13
+D3 Len: 201446352 R: 1972456 W: 2658652 Time: 20-11-2026 09:24:13
+D4 Len: 201470624 R: 2263412 W: 2963620 Time: 20-11-2026 09:24:13
+D5 Len: 0 R: 553648128 W: 4110879232 Time: 01-01-1970 00:00:00
+D6 Len: 0 R: 553648128 W: 4110879232 Time: 01-01-1970 00:00:00
+D7 Len: 0 R: 67108864 W: 33554432 Time: 01-01-1970 00:00:00
+D8 Len: 0 R: 33554432 W: 33554432 Time: 01-01-1970 00:00:00
+
+
+
+----------------------------
+389   2026-11-20 09:24:13
+----------------------------
+Major Type: Information
+Minor Type: System Running Status
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: N/A
+
+DSP Exception Info Idx 0 (Format wIdxNotUpTime;lostPacket;streamOverCnt;fileRecOverCnt;dspToAppOver;streamType;dspErrStatus)
+DSP Chan 0:65534 ;0 ;0 ;180 ;0 ;0xaa ;0 ;
+DSP Chan 1:65535 ;0 ;0 ;2395 ;0 ;0xaa ;0 ;
+DSP Chan 2:65534 ;0 ;0 ;6670 ;0 ;0xaa ;0 ;
+DSP Chan 3:0 ;0 ;0 ;6254 ;0 ;0xaa ;0 ;
+DSP Chan 4:0 ;0 ;0 ;0 ;0 ;0x00 ;0 ;
+DSP Chan 5:0 ;0 ;0 ;0 ;0 ;0x00 ;0 ;
+DSP Chan 6:0 ;0 ;0 ;0 ;0 ;0x00 ;0 ;
+DSP Chan 7:0 ;0 ;0 ;0 ;0 ;0x00 ;0 ;
+
+
+
+----------------------------
+390   2026-11-20 09:24:13
+----------------------------
+Major Type: Information
+Minor Type: System Running Status
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: N/A
+
+System status: 2
+User: 0%
+Sys: 0%
+Iowait: 0%
+Soft: 4%
+Idle: 95%
+Total memory: 604.24MB
+Free memory: 346.97MB
+Buffer: 28KB
+Cached: 0KB
+Main output: HDMI(2)
+Main output status: 11
+Main output screen-division: 0
+Enable main output screensaver: 1
+Aux output: None(-1)
+Aux output status: 0
+Aux output screen-division: 0
+Enable Aux output  screensaver: 1
+Current output: 2
+Motherboard temperature: 127
+DSP status: 
+CPU Temperature: 0
+Flash write frequency: 0
+
+
+
+----------------------------
+391   2026-11-20 09:24:13
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+392   2026-11-20 09:24:14
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+393   2026-11-20 09:24:18
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+394   2026-11-20 09:24:21
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+395   2026-11-20 09:24:28
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+396   2026-11-20 09:24:35
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+397   2026-11-20 09:24:37
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+398   2026-11-20 09:24:42
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+399   2026-11-20 09:24:43
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+400   2026-11-20 09:24:44
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+401   2026-11-20 09:24:50
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+402   2026-11-20 09:24:52
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+403   2026-11-20 09:24:58
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+404   2026-11-20 09:25:05
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+405   2026-11-20 09:25:07
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+406   2026-11-20 09:25:13
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+407   2026-11-20 09:25:15
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+408   2026-11-20 09:25:15
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+409   2026-11-20 09:25:20
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+410   2026-11-20 09:25:22
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+411   2026-11-20 09:25:29
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+412   2026-11-20 09:25:36
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+413   2026-11-20 09:25:39
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+414   2026-11-20 09:25:44
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+415   2026-11-20 09:25:45
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+416   2026-11-20 09:25:45
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+417   2026-11-20 09:25:51
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+418   2026-11-20 09:25:52
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+419   2026-11-20 09:25:59
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+420   2026-11-20 09:26:06
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+421   2026-11-20 09:26:09
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+422   2026-11-20 09:26:14
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+423   2026-11-20 09:26:16
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+424   2026-11-20 09:26:16
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+425   2026-11-20 09:26:21
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+426   2026-11-20 09:26:23
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+427   2026-11-20 09:26:30
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+428   2026-11-20 09:26:38
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+429   2026-11-20 09:26:40
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+430   2026-11-20 09:26:45
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+431   2026-11-20 09:26:46
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+432   2026-11-20 09:26:46
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+433   2026-11-20 09:26:54
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+434   2026-11-20 09:26:55
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+435   2026-11-20 09:27:01
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+436   2026-11-20 09:27:08
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+437   2026-11-20 09:27:11
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+438   2026-11-20 09:27:16
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+439   2026-11-20 09:27:18
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+440   2026-11-20 09:27:18
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+441   2026-11-20 09:27:23
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+442   2026-11-20 09:27:25
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+443   2026-11-20 09:27:31
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+444   2026-11-20 09:27:37
+----------------------------
+Major Type: Information
+Minor Type: System Running Status
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: N/A
+
+chan,chanType,recType,Stat,overflow,recordCommand,bPause,bSwitch,Online,Disk
+1,2,0,1,0,0,0,0,ON,/dev/h_sda
+2,2,0,1,0,0,0,0,ON,/dev/h_sda
+3,2,0,1,0,0,0,0,ON,/dev/h_sda
+4,2,0,1,0,0,0,0,ON,/dev/h_sda
+1,2,1,1,0,5,0,0,ON,/dev/h_sda
+2,2,1,1,0,5,0,0,ON,/dev/h_sda
+3,2,1,1,0,5,0,0,ON,/dev/h_sda
+4,2,1,1,0,5,0,0,ON,/dev/h_sda
+1,2,6,1,0,0,0,0,ON,/dev/h_sda
+2,2,6,1,0,0,0,0,ON,/dev/h_sda
+3,2,6,1,0,0,0,0,ON,/dev/h_sda
+4,2,6,1,0,0,0,0,ON,/dev/h_sda
+1,1,4098,1,0,0,0,0,OFF,/dev/h_sda
+1,1,4099,1,0,0,0,0,OFF,/dev/h_sda
+
+
+
+----------------------------
+445   2026-11-20 09:27:39
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+446   2026-11-20 09:27:41
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+447   2026-11-20 09:27:47
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+448   2026-11-20 09:27:47
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+449   2026-11-20 09:27:48
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+450   2026-11-20 09:27:54
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+451   2026-11-20 09:27:56
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+452   2026-11-20 09:28:03
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+453   2026-11-20 09:28:10
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+454   2026-11-20 09:28:12
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+455   2026-11-20 09:28:17
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+456   2026-11-20 09:28:19
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+457   2026-11-20 09:28:20
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+458   2026-11-20 09:28:24
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+459   2026-11-20 09:28:28
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+460   2026-11-20 09:28:33
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+461   2026-11-20 09:28:41
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+462   2026-11-20 09:28:42
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+463   2026-11-20 09:28:47
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+464   2026-11-20 09:28:48
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+465   2026-11-20 09:28:51
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+466   2026-11-20 09:28:55
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+467   2026-11-20 09:28:58
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+468   2026-11-20 09:29:04
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+469   2026-11-20 09:29:12
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+470   2026-11-20 09:29:12
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+471   2026-11-20 09:29:18
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+472   2026-11-20 09:29:20
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+473   2026-11-20 09:29:21
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+474   2026-11-20 09:29:25
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+475   2026-11-20 09:29:29
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+476   2026-11-20 09:29:36
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+477   2026-11-20 09:29:43
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+478   2026-11-20 09:29:43
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+479   2026-11-20 09:29:49
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+480   2026-11-20 09:29:49
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+481   2026-11-20 09:29:53
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+482   2026-11-20 09:29:57
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+483   2026-11-20 09:30:00
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+484   2026-11-20 09:30:06
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+485   2026-11-20 09:30:13
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+486   2026-11-20 09:30:13
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+487   2026-11-20 09:30:20
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+488   2026-11-20 09:30:20
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+489   2026-11-20 09:30:23
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+490   2026-11-20 09:30:28
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+491   2026-11-20 09:30:30
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+492   2026-11-20 09:30:37
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+493   2026-11-20 09:30:44
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+494   2026-11-20 09:30:45
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+495   2026-11-20 09:30:51
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+496   2026-11-20 09:30:51
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+497   2026-11-20 09:30:54
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+498   2026-11-20 09:30:59
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+499   2026-11-20 09:31:01
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+500   2026-11-20 09:31:08
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+501   2026-11-20 09:31:15
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+502   2026-11-20 09:31:15
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+503   2026-11-20 09:31:23
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+504   2026-11-20 09:31:23
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+505   2026-11-20 09:31:24
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+506   2026-11-20 09:31:30
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D4
+
+None
+
+
+----------------------------
+507   2026-11-20 09:31:32
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D3
+
+None
+
+
+----------------------------
+508   2026-11-20 09:31:39
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+509   2026-11-20 09:31:46
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Stopped
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D1
+
+None
+
+
+----------------------------
+510   2026-11-20 09:31:47
+----------------------------
+Major Type: Alarm
+Minor Type: Motion Detection Started
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: D2
+
+None
+
+
+----------------------------
+511   2026-11-20 09:31:47
+----------------------------
+Major Type: Information
+Minor Type: System Running Status
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: N/A
+
+Chan[4][VIDEO] time[2026-11-20 09:31:47] cost[3175 s] Opt[FINALIZE_FILE] Status[-17] bFinal[1] HdNo[1] FileNo[67] SegNo[0] eT[2026-11-20 09:31:47]
+
+
+
+----------------------------
+512   2026-11-20 09:31:47
+----------------------------
+Major Type: Information
+Minor Type: System Running Status
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: N/A
+
+Chan[4][VIDEO] time[2026-11-20 09:31:47] cost[0 s] Opt[ALLOC_FILE] Status[1] HdNo[1] FileNo[72] SegNo[0]
+
+
+
+----------------------------
+513   2026-11-20 09:31:47
+----------------------------
+Major Type: Information
+Minor Type: System Running Status
+Local User: N/A
+Host IP Address: N/A
+Parameter Type: N/A
+Camera No.: N/A
+
+Chan[4][VIDEO] time[2026-11-20 09:31:47] cost[0 s] Opt[FIRST_KEY] FirstKey[2026-11-20 09:31:47] LastKey[1970-01-01 00:00:00] bCpLastKey[0] IFrames[1]
+
+
+
+
+
+********************** LOG  END*************************
+
+
