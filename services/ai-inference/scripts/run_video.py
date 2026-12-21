@@ -84,7 +84,7 @@ def main() -> int:
         detector=detector,
         hand_reader=MediaPipeHandAdapter(),
         display_reader=EasyOcrDisplayAdapter(gpu=not args.cpu_ocr),
-        identity=BaleIdentityRegistry(),
+        identity=BaleIdentityRegistry.from_config(config),
     )
 
     capture = cv2.VideoCapture(str(args.video))

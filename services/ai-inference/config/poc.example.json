@@ -9,6 +9,15 @@
   },
   "weightUnit": "kg",
   "weightPattern": "\\d+(?:\\.\\d+)?",
+  "identity": {
+    "mode": "belt_plane",
+    "handoffTtlSeconds": 45,
+    "crossCameraIou": 0.12,
+    "inspectIou": 0.08,
+    "beltMatchDistance": 0.22,
+    "cameraOrder": ["CAM-01", "CAM-02", "CAM-03", "CAM-04"],
+    "allocatorCameras": ["CAM-01", "CAM-02"]
+  },
   "thresholds": {
     "minObservationConfidence": 0.55,
     "detectMinConfidence": 0.50,

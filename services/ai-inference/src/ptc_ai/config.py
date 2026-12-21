@@ -24,6 +24,7 @@ def _polygon(value: Any, name: str) -> Polygon:
 
 
 CAMERA_ROLES = frozenset({"detect", "inspect", "combined"})
+IDENTITY_MODES = frozenset({"belt_plane", "legacy_iou"})
 # Recommended production layout (set explicitly in camera config):
 # CAM-01/CAM-02 = detect, CAM-03/CAM-04 = inspect.
 
@@ -37,6 +38,7 @@ class CameraRois:
     entry: Polygon | None = None
     grading: Polygon | None = None
     role: str = "combined"
+    belt_image_points: Polygon | None = None
 
     @property
     def entry_zone(self) -> Polygon:
@@ -47,6 +49,22 @@ class CameraRois:
     def grading_zone(self) -> Polygon:
         """Physical grading ROI, falling back to the legacy inspection ROI."""
         return self.grading or self.inspection
+
+
+@dataclass(frozen=True, slots=True)
+class IdentityConfig:
+    """Cross-camera bale ID fusion.
+
+    Set ``mode`` to ``legacy_iou`` to roll back the belt-plane trial.
+    """
+
+    mode: str = "belt_plane"
+    handoff_ttl_seconds: float = 45.0
+    cross_camera_iou: float = 0.12
+    inspect_iou: float = 0.08
+    belt_match_distance: float = 0.22
+    camera_order: tuple[str, ...] = ()
+    allocator_cameras: tuple[str, ...] = ()
 
 
 @dataclass(frozen=True, slots=True)
@@ -79,6 +97,7 @@ class AiConfig:
     versions: ReleaseVersions
     cameras: dict[str, CameraRois]
     thresholds: Thresholds
+    identity: IdentityConfig = IdentityConfig()
     weight_unit: str = "kg"
     weight_pattern: str = r"\d+(?:\.\d+)?"
 
@@ -105,6 +124,7 @@ class AiConfig:
             inspection = _polygon(raw.get("inspection"), f"{camera_id}.inspection")
             entry_raw = raw.get("entry")
             grading_raw = raw.get("grading")
+            belt_raw = raw.get("beltImagePoints")
             role_raw = raw.get("role", "combined")
             role = str(role_raw).strip().lower()
             if role not in CAMERA_ROLES:
@@ -119,12 +139,15 @@ class AiConfig:
                 entry=_polygon(entry_raw, f"{camera_id}.entry") if entry_raw is not None else None,
                 grading=_polygon(grading_raw, f"{camera_id}.grading") if grading_raw is not None else None,
                 role=role,
+                belt_image_points=(
+                    _polygon(belt_raw, f"{camera_id}.beltImagePoints") if belt_raw is not None else None
+                ),
             )
         threshold_data = data.get("thresholds") or {}
         thresholds = Thresholds(
             min_observation_confidence=float(threshold_data.get("minObservationConfidence", 0.55)),
-            detect_min_confidence=float(threshold_data.get("detectMinConfidence", 0.85)),
-            inspect_min_confidence=float(threshold_data.get("inspectMinConfidence", 0.65)),
+            detect_min_confidence=float(threshold_data.get("detectMinConfidence", 0.50)),
+            inspect_min_confidence=float(threshold_data.get("inspectMinConfidence", 0.40)),
             hand_min_contact_seconds=float(threshold_data.get("handMinContactSeconds", 2.0)),
             hand_min_motion=float(threshold_data.get("handMinMotion", 0.04)),
             grading_min_seconds=float(threshold_data.get("gradingMinSeconds", 0.5)),
@@ -134,10 +157,30 @@ class AiConfig:
             ocr_tolerance=float(threshold_data.get("ocrTolerance", 0.05)),
             session_timeout_seconds=float(threshold_data.get("sessionTimeoutSeconds", 180.0)),
         )
+        identity_data = data.get("identity") or {}
+        if not isinstance(identity_data, dict):
+            raise ValueError("identity configuration must be an object")
+        mode = str(identity_data.get("mode") or "belt_plane").strip().lower()
+        if mode not in IDENTITY_MODES:
+            raise ValueError(f"identity.mode must be one of {sorted(IDENTITY_MODES)}")
+        camera_order_raw = identity_data.get("cameraOrder") or []
+        allocator_raw = identity_data.get("allocatorCameras") or []
+        if not isinstance(camera_order_raw, list) or not isinstance(allocator_raw, list):
+            raise ValueError("identity.cameraOrder and identity.allocatorCameras must be arrays")
+        identity = IdentityConfig(
+            mode=mode,
+            handoff_ttl_seconds=float(identity_data.get("handoffTtlSeconds", 45.0)),
+            cross_camera_iou=float(identity_data.get("crossCameraIou", 0.12)),
+            inspect_iou=float(identity_data.get("inspectIou", 0.08)),
+            belt_match_distance=float(identity_data.get("beltMatchDistance", 0.22)),
+            camera_order=tuple(str(item) for item in camera_order_raw),
+            allocator_cameras=tuple(str(item) for item in allocator_raw),
+        )
         return cls(
             versions=versions,
             cameras=cameras,
             thresholds=thresholds,
+            identity=identity,
             weight_unit=str(data.get("weightUnit") or "kg"),
             weight_pattern=str(data.get("weightPattern") or r"\d+(?:\.\d+)?"),
         )

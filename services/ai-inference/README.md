@@ -83,7 +83,7 @@ python scripts/run_video.py \
   --start-time 2026-08-05T10:00:00+05:00
 ```
 
-Four-camera shared identity:
+Four-camera shared identity (belt-plane trial):
 
 ```bash
 python scripts/run_multi_camera.py \
@@ -95,6 +95,8 @@ python scripts/run_multi_camera.py \
   --camera CAM-04=/restricted/cam4.mp4 \
   --output /restricted/results/events.jsonl
 ```
+
+Cross-camera IDs use `identity.mode=belt_plane` by default: boxes are projected onto a shared belt plane (homography from each camera's `beltImagePoints`, falling back to the inspection ROI), only allocator cameras mint `bale-N`, and other cameras inherit via belt distance or FIFO handoff. Set `"mode": "legacy_iou"` in the config `identity` block to roll back instantly.
 
 ## Detector training
 
