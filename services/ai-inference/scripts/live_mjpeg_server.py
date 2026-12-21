@@ -111,10 +111,20 @@ def _assign(files: list[Path]) -> list[tuple[str, Path]]:
     return assigned
 
 
-def _draw(frame, detections, role: str, camera_id: str):
+def _draw(
+    frame,
+    detections,
+    role: str,
+    camera_id: str,
+    id_map: dict[str, str] | None = None,
+    *,
+    identity_mode: str | None = None,
+    allocated_count: int | None = None,
+):
     import cv2
 
     out = frame.copy()
+    mapping = id_map or {}
     for item in detections:
         x1 = int(item.box.x1 * out.shape[1])
         y1 = int(item.box.y1 * out.shape[0])
@@ -124,7 +134,11 @@ def _draw(frame, detections, role: str, camera_id: str):
         color = (0, 220, 0) if ("inspect" in name or "opening" in name) else (0, 200, 255)
         label = f"{item.class_name} {item.confidence:.2f}"
         if item.track_id is not None:
-            label = f"id:{item.track_id} | {label}"
+            global_id = mapping.get(str(item.track_id))
+            if global_id:
+                label = f"{global_id} | {label}"
+            else:
+                label = f"local:{item.track_id} | {label}"
             color = (0, 255, 255)
         cv2.rectangle(out, (x1, y1), (x2, y2), color, 2)
         cv2.putText(out, label, (x1, max(22, y1 - 8)), cv2.FONT_HERSHEY_SIMPLEX, 0.55, color, 2)
@@ -137,6 +151,11 @@ def _draw(frame, detections, role: str, camera_id: str):
         (255, 255, 255),
         2,
     )
+    if identity_mode is not None:
+        detail = f"identity:{identity_mode}"
+        if allocated_count is not None:
+            detail = f"{detail} bales:{allocated_count}"
+        cv2.putText(out, detail, (12, 54), cv2.FONT_HERSHEY_SIMPLEX, 0.55, (180, 255, 180), 2)
     return out
 
 
@@ -265,7 +284,16 @@ class CameraWorker:
                         fx=self.display_scale,
                         fy=self.display_scale,
                     )
-                annotated = _draw(display, last_detections, self.role, self.camera_id)
+                identity = getattr(self.pipeline, "identity", None)
+                annotated = _draw(
+                    display,
+                    last_detections,
+                    self.role,
+                    self.camera_id,
+                    id_map=getattr(self.pipeline, "_local_to_global", None),
+                    identity_mode=getattr(identity, "mode", None),
+                    allocated_count=getattr(identity, "allocated_count", None),
+                )
                 self._set_jpeg(annotated)
                 self._frame_count = frame_index
             # Flush open bale sessions at end of each video pass so KPIs update.
@@ -405,7 +433,7 @@ def main() -> int:
             print("Inference device: cpu (CUDA unavailable)", flush=True)
     except Exception as error:  # noqa: BLE001
         print(f"Inference device: cpu ({error})", flush=True)
-    identity = BaleIdentityRegistry()
+    identity = BaleIdentityRegistry.from_config(config)
     ingest_client = None
     if not args.no_ingest and args.ingest_url and args.ingest_token:
         ingest_client = PlatformIngestClient(args.ingest_url, args.ingest_token)

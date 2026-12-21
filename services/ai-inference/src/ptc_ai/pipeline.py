@@ -436,6 +436,8 @@ class RuntimePipeline:
         if local is None:
             return None
         bale_id = self.identity.resolve_detect(self.camera_id, local, detection.box, timestamp)
+        if bale_id is None:
+            return None
         self._local_to_global[local] = bale_id
         return bale_id
 
@@ -478,6 +480,8 @@ class RuntimePipeline:
             local = self._track_id(detection)
             assert local is not None
             bale_id = self.identity.resolve_detect(self.camera_id, local, detection.box, timestamp)
+            if bale_id is None:
+                continue
             self._local_to_global[local] = bale_id
             seen_global.add(bale_id)
             state = self.active.get(bale_id)

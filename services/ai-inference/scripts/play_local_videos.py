@@ -190,7 +190,7 @@ def main() -> int:
     detect_conf = config.thresholds.detect_min_confidence
     inspect_conf = config.thresholds.inspect_min_confidence
     track_weights, inspection_weights = resolve_model_weights(models_dir=models_dir)
-    identity = BaleIdentityRegistry()
+    identity = BaleIdentityRegistry.from_config(config)
     assignments = _assign_cameras(files)
     print("Assignments:")
     for camera_id, path in assignments:

@@ -80,7 +80,7 @@ class CameraRoleTests(unittest.TestCase):
                 },
             }
         )
-        identity = BaleIdentityRegistry()
+        identity = BaleIdentityRegistry.from_config(config)
         detect = RuntimePipeline(
             config,
             "CAM-01",

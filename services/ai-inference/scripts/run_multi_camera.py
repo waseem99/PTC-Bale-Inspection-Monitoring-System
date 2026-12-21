@@ -76,7 +76,7 @@ def main() -> int:
     except FileNotFoundError as extra:
         raise SystemExit(str(extra)) from extra
 
-    identity = BaleIdentityRegistry()
+    identity = BaleIdentityRegistry.from_config(config)
     pipelines: dict[str, RuntimePipeline] = {}
     captures: dict[str, Any] = {}
     for camera_id, video in args.camera:
