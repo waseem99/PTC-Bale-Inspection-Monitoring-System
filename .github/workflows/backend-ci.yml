@@ -265,7 +265,7 @@ jobs:
           docker compose --env-file infrastructure/local/.env --file infrastructure/local/docker-compose.api.yml ps
           docker compose --env-file infrastructure/local/.env --file infrastructure/local/docker-compose.api.yml logs
           exit 1
-      - run: pnpm exec playwright install --with-deps chromium
+      - run: pnpm exec playwright install --with-deps chromium firefox
         working-directory: apps/dashboard-web
       - run: pnpm test:e2e
         working-directory: apps/dashboard-web

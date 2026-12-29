@@ -27,7 +27,12 @@ function observeBrowserHealth(page: Page): string[] {
   const issues: string[] = [];
 
   page.on('console', (message) => {
-    if (message.type() === 'error') issues.push(`console: ${message.text()}`);
+    if (message.type() !== 'error') return;
+    // The anonymous session probe and the invalid-credentials case return 401 by design.
+    const url = message.location().url;
+    if (/^Failed to load resource: .*\b401\b/.test(message.text()) &&
+        /\/api\/auth\/(me|login)$/.test(url) && new URL(url).origin === new URL(page.url()).origin) return;
+    issues.push(`console: ${message.text()}`);
   });
   page.on('pageerror', (error) => issues.push(`pageerror: ${error.message}`));
   page.on('response', (response) => {
@@ -48,8 +53,13 @@ function expectHealthyBrowser(issues: string[]): void {
 }
 
 async function expectDeploymentReady(page: Page): Promise<void> {
-  await page.goto('/login', { waitUntil: 'domcontentloaded' });
-  await expect(page.getByText('API & DB ready', { exact: true })).toBeVisible();
+  const [ready] = await Promise.all([
+    page.waitForResponse((response) => response.url() === new URL('/readyz', EXTERNAL_TARGET).href),
+    page.goto('/login', { waitUntil: 'domcontentloaded' }),
+  ]);
+  expect(ready.status()).toBe(200);
+  expect(await ready.json()).toMatchObject({ status: 'ready', database: 'connected' });
+  await expect(page.getByRole('button', { name: 'Sign in', exact: true })).toBeEnabled();
 }
 
 async function signIn(page: Page, role: Role): Promise<void> {
@@ -63,7 +73,11 @@ async function signIn(page: Page, role: Role): Promise<void> {
 }
 
 async function signOut(page: Page): Promise<void> {
-  await page.getByRole('button', { name: /^Sign out / }).click();
+  const [logout] = await Promise.all([
+    page.waitForResponse((response) => response.url() === new URL('/api/auth/logout', page.url()).href),
+    page.getByRole('button', { name: /^Sign out / }).click(),
+  ]);
+  expect(logout.status()).toBe(204);
   await expect(page).toHaveURL(/\/login/);
 }
 
@@ -83,7 +97,11 @@ test.describe('Codistan deployed browser acceptance', () => {
     await expectDeploymentReady(page);
     await page.getByLabel('Username', { exact: true }).fill(usernames.supervisor);
     await page.getByLabel('Password', { exact: true }).fill('definitely-not-the-right-password');
-    await page.getByRole('button', { name: 'Sign in' }).click();
+    const [denied] = await Promise.all([
+      page.waitForResponse((response) => response.url() === new URL('/api/auth/login', page.url()).href),
+      page.getByRole('button', { name: 'Sign in' }).click(),
+    ]);
+    expect(denied.status()).toBe(401);
     await expect(page.getByRole('alert')).toContainText('username or password is incorrect');
     await expect(page).toHaveURL(/\/login/);
     expectHealthyBrowser(issues);
@@ -93,7 +111,7 @@ test.describe('Codistan deployed browser acceptance', () => {
     const issues = observeBrowserHealth(page);
     await page.goto('/events', { waitUntil: 'domcontentloaded' });
     await expect(page).toHaveURL(/\/login/);
-    await expect(page.getByRole('heading', { name: 'Operational visibility for every inspection.' })).toBeVisible();
+    await expect(page.getByRole('heading', { name: 'Sign in', exact: true })).toBeVisible();
     expectHealthyBrowser(issues);
   });
 
@@ -206,19 +224,18 @@ test.describe('Codistan deployed browser acceptance', () => {
     expectHealthyBrowser(issues);
   });
 
-  test('core deployed screens have no critical accessibility violations', async ({ page }) => {
-    const issues = observeBrowserHealth(page);
-    await signIn(page, 'supervisor');
+  const screens = [
+    { path: '/overview', heading: 'Overview' },
+    { path: '/live', heading: 'Live Monitoring' },
+    { path: '/events', heading: 'Events' },
+    { path: '/health', heading: 'System Health' },
+    { path: '/reports', heading: 'Reports' },
+  ] as const;
 
-    const screens = [
-      { path: '/overview', heading: 'Overview' },
-      { path: '/live', heading: 'Live Monitoring' },
-      { path: '/events', heading: 'Events' },
-      { path: '/health', heading: 'System Health' },
-      { path: '/reports', heading: 'Reports' },
-    ] as const;
-
-    for (const screen of screens) {
+  for (const screen of screens) {
+    test(`deployed ${screen.path} has no critical accessibility violations`, async ({ page }) => {
+      const issues = observeBrowserHealth(page);
+      await signIn(page, 'supervisor');
       await page.goto(screen.path, { waitUntil: 'domcontentloaded' });
       await expect(page.getByRole('heading', { name: screen.heading, exact: true })).toBeVisible();
       const results = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa']).analyze();
@@ -226,8 +243,7 @@ test.describe('Codistan deployed browser acceptance', () => {
         results.violations.filter((violation) => violation.impact === 'critical'),
         `${screen.path} critical accessibility violations`,
       ).toEqual([]);
-    }
-
-    expectHealthyBrowser(issues);
-  });
+      expectHealthyBrowser(issues);
+    });
+  }
 });

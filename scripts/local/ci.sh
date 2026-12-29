@@ -130,7 +130,8 @@ validate_compose() {
     (.services["edge-spool"].ports == null) and
     (.services.proxy.ports | length == 1) and
     (.services.proxy.ports[0].host_ip == "127.0.0.1") and
-    (.services.api.environment.SESSION_TTL_HOURS == "720") and
+    # Use a shorter idle lifetime in CI so renewal can advance below the absolute cap.
+    (.services.api.environment.SESSION_TTL_HOURS == "24") and
     (.services.api.environment.SESSION_ABSOLUTE_TTL_HOURS == "720") and
     (.networks.backend.internal == true) and
     ((.networks.frontend.internal // false) == false)
@@ -224,11 +225,9 @@ authenticated_checks() {
     --range 0-15 "$BASE_URL$evidence_url" > "$WORK_ROOT/evidence-range.bin"
   [[ "$(wc -c < "$WORK_ROOT/evidence-range.bin")" -eq 16 ]] || fail "Evidence range response is invalid"
 
-  set +e
+  local realtime_status=0
   timeout 5 curl --no-buffer --silent --show-error --cookie "$WORK_ROOT/supervisor.cookies" \
-    "$BASE_URL/api/realtime" > "$WORK_ROOT/realtime.txt"
-  local realtime_status=$?
-  set -e
+    "$BASE_URL/api/realtime" > "$WORK_ROOT/realtime.txt" || realtime_status=$?
   [[ "$realtime_status" -eq 0 || "$realtime_status" -eq 124 ]] || fail "Realtime stream failed"
   grep -Eq 'retry:|event:' "$WORK_ROOT/realtime.txt" || fail "Realtime stream did not initialize"
 }
