@@ -1,6 +1,7 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test, type Download, type Page } from '@playwright/test';
 import { stat } from 'node:fs/promises';
+import { forgetSeededSession, rememberSeededSession, restoreSeededSession } from './seeded-session';
 
 const EXTERNAL_TARGET = process.env.PLAYWRIGHT_BASE_URL?.trim();
 const EVENT_ID = process.env.E2E_EVENT_ID?.trim() || 'EVT-2407-0253';
@@ -62,17 +63,24 @@ async function expectDeploymentReady(page: Page): Promise<void> {
   await expect(page.getByRole('button', { name: 'Sign in', exact: true })).toBeEnabled();
 }
 
-async function signIn(page: Page, role: Role): Promise<void> {
+async function signIn(page: Page, role: Role, fresh = false): Promise<void> {
+  if (!fresh && (await restoreSeededSession(page, role))) {
+    await expect(page.getByRole('heading', { name: 'Overview', exact: true })).toBeVisible();
+    await expect(page.getByText(role, { exact: true })).toBeVisible();
+    return;
+  }
   await expectDeploymentReady(page);
   await page.getByLabel('Username', { exact: true }).fill(usernames[role]);
   await page.getByLabel('Password', { exact: true }).fill(passwordFor(role));
   await page.getByRole('button', { name: 'Sign in' }).click();
   await expect(page).toHaveURL(/\/overview$/);
+  await rememberSeededSession(page, role);
   await expect(page.getByRole('heading', { name: 'Overview', exact: true })).toBeVisible();
   await expect(page.getByText(role, { exact: true })).toBeVisible();
 }
 
-async function signOut(page: Page): Promise<void> {
+async function signOut(page: Page, role: Role): Promise<void> {
+  forgetSeededSession(role);
   const [logout] = await Promise.all([
     page.waitForResponse((response) => response.url() === new URL('/api/auth/logout', page.url()).href),
     page.getByRole('button', { name: /^Sign out / }).click(),
@@ -118,7 +126,7 @@ test.describe('Codistan deployed browser acceptance', () => {
   for (const role of ['viewer', 'supervisor', 'admin'] as const) {
     test(`${role} can authenticate through the deployed browser`, async ({ page }) => {
       const issues = observeBrowserHealth(page);
-      await signIn(page, role);
+      await signIn(page, role, true);
       await page.reload({ waitUntil: 'domcontentloaded' });
       await expect(page).toHaveURL(/\/overview$/);
       await expect(page.getByRole('heading', { name: 'Overview', exact: true })).toBeVisible();
@@ -184,8 +192,8 @@ test.describe('Codistan deployed browser acceptance', () => {
     await expect(page.getByLabel('Supervisor remarks')).toHaveValue(marker);
     await expect(page.getByRole('heading', { name: 'Recorded review history' })).toBeVisible();
 
-    await signOut(page);
-    await signIn(page, 'supervisor');
+    await signOut(page, 'supervisor');
+    await signIn(page, 'supervisor', true);
     await page.goto(`/events/${encodeURIComponent(EVENT_ID)}`);
     await expect(page.getByLabel('Supervisor remarks')).toHaveValue(marker);
 
@@ -218,7 +226,7 @@ test.describe('Codistan deployed browser acceptance', () => {
   test('logout revokes browser access to protected screens', async ({ page }) => {
     const issues = observeBrowserHealth(page);
     await signIn(page, 'admin');
-    await signOut(page);
+    await signOut(page, 'admin');
     await page.goto('/health', { waitUntil: 'domcontentloaded' });
     await expect(page).toHaveURL(/\/login/);
     expectHealthyBrowser(issues);

@@ -1,15 +1,21 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
 import type { Page } from '@playwright/test';
+import { rememberSeededSession, restoreSeededSession } from './seeded-session';
 
 const PASSWORD = process.env.E2E_PASSWORD ?? 'PTC-Demo-2026!';
 
 async function signIn(page: Page) {
+  if (await restoreSeededSession(page, 'supervisor')) {
+    await expect(page.getByRole('heading', { name: 'Overview', exact: true })).toBeVisible();
+    return;
+  }
   await page.goto('/login');
   await page.getByLabel('Username', { exact: true }).fill('supervisor');
   await page.getByLabel('Password', { exact: true }).fill(PASSWORD);
   await page.getByRole('button', { name: 'Sign in' }).click();
   await expect(page).toHaveURL(/\/overview$/);
+  await rememberSeededSession(page, 'supervisor');
   await expect(page.getByRole('heading', { name: 'Overview' })).toBeVisible();
 }
 

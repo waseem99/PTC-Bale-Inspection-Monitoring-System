@@ -222,10 +222,17 @@ jobs:
   e2e-live:
     runs-on: ubuntu-latest
     timeout-minutes: 45
-    needs: [quality, container]
+    # Compose builds its own images. Run alongside the separate image smoke job.
+    needs: quality
+    # Give each browser an isolated database, cookie lifetime and review history.
+    strategy:
+      fail-fast: false
+      matrix:
+        browser: [chromium, firefox]
     env:
       E2E_PASSWORD: CI-Live-API-Password-2026!
       PLAYWRIGHT_BASE_URL: http://127.0.0.1:8080
+      E2E_SEEDED_STACK: 'true'
       CI: 'true'
     steps:
       - uses: actions/checkout@v4
@@ -265,14 +272,14 @@ jobs:
           docker compose --env-file infrastructure/local/.env --file infrastructure/local/docker-compose.api.yml ps
           docker compose --env-file infrastructure/local/.env --file infrastructure/local/docker-compose.api.yml logs
           exit 1
-      - run: pnpm exec playwright install --with-deps chromium firefox
+      - run: pnpm exec playwright install --with-deps ${{ matrix.browser }}
         working-directory: apps/dashboard-web
-      - run: pnpm test:e2e
+      - run: pnpm test:e2e --project=${{ matrix.browser }}
         working-directory: apps/dashboard-web
       - if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: seeded-postgresql-api-playwright-report-${{ github.sha }}
+          name: seeded-postgresql-api-playwright-report-${{ matrix.browser }}-${{ github.sha }}
           path: apps/dashboard-web/playwright-report
           if-no-files-found: ignore
           retention-days: 14
