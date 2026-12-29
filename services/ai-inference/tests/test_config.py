@@ -63,6 +63,44 @@ class ConfigTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             AiConfig.from_dict({"cameras": {"CAM-01": {"inspection": [[2, 0]]}}})
 
+    def test_detect_and_inspect_confidence_defaults_and_overrides(self):
+        defaults = AiConfig.from_dict({"cameras": {"CAM-01": self.legacy_camera()}})
+        self.assertEqual(0.50, defaults.thresholds.detect_min_confidence)
+        self.assertEqual(0.40, defaults.thresholds.inspect_min_confidence)
+
+        configured = AiConfig.from_dict(
+            {
+                "cameras": {"CAM-01": self.legacy_camera()},
+                "thresholds": {"detectMinConfidence": 0.9, "inspectMinConfidence": 0.6},
+            }
+        )
+        self.assertEqual(0.9, configured.thresholds.detect_min_confidence)
+        self.assertEqual(0.6, configured.thresholds.inspect_min_confidence)
+
+    def test_identity_defaults_and_overrides(self):
+        defaults = AiConfig.from_dict({"cameras": {"CAM-01": self.legacy_camera()}})
+        self.assertEqual("belt_plane", defaults.identity.mode)
+
+        configured = AiConfig.from_dict(
+            {
+                "cameras": {"CAM-01": self.legacy_camera()},
+                "identity": {
+                    "mode": "legacy_iou",
+                    "beltMatchDistance": 0.3,
+                    "allocatorCameras": ["CAM-01"],
+                },
+            }
+        )
+        self.assertEqual("legacy_iou", configured.identity.mode)
+        self.assertEqual(0.3, configured.identity.belt_match_distance)
+        self.assertEqual(("CAM-01",), configured.identity.allocator_cameras)
+
+    def test_belt_image_points_optional(self):
+        camera = self.legacy_camera()
+        camera["beltImagePoints"] = [[0.05, 0.2], [0.8, 0.15], [0.85, 0.9], [0.1, 0.85]]
+        config = AiConfig.from_dict({"cameras": {"CAM-01": camera}})
+        self.assertEqual(4, len(config.cameras["CAM-01"].belt_image_points))
+
 
 if __name__ == "__main__":
     unittest.main()

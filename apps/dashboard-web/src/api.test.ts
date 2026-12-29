@@ -1,5 +1,6 @@
-import { beforeEach, describe, expect, it } from 'vitest';
-import { __testables, api, generateMockEvents } from './api';
+import { beforeEach, describe, expect, it, vi } from 'vitest';
+import { __testables, api, generateMockEvents, runtime } from './api';
+import { certificationApi } from './api/certification';
 
 describe('mock API provider', () => {
   beforeEach(() => {
@@ -76,4 +77,37 @@ describe('mock API provider', () => {
       }),
     ).rejects.toMatchObject({ code: 'FORBIDDEN', status: 403 });
   });
+});
+
+it('closes realtime on page hide and restores it once on back-forward navigation', () => {
+  const mode = runtime.dataMode;
+  const streams: TestStream[] = [];
+  class TestStream extends EventTarget {
+    close = vi.fn();
+    constructor() {
+      super();
+      streams.push(this);
+    }
+  }
+  const update = vi.fn();
+  vi.stubGlobal('EventSource', TestStream);
+  runtime.dataMode = 'live';
+  const unsubscribe = certificationApi.subscribe(update);
+  try {
+    window.dispatchEvent(new Event('pageshow'));
+    expect(streams).toHaveLength(1);
+    window.dispatchEvent(new Event('pagehide'));
+    expect(streams[0]?.close).toHaveBeenCalledTimes(1);
+    window.dispatchEvent(new Event('pageshow'));
+    expect(streams).toHaveLength(2);
+    streams[1]?.dispatchEvent(new Event('inspection-event'));
+    expect(update).toHaveBeenCalledWith('inspection-event');
+  } finally {
+    unsubscribe();
+    vi.unstubAllGlobals();
+    runtime.dataMode = mode;
+  }
+  expect(streams[1]?.close).toHaveBeenCalledTimes(1);
+  window.dispatchEvent(new Event('pageshow'));
+  expect(streams).toHaveLength(2);
 });

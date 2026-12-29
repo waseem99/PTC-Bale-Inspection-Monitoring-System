@@ -1,6 +1,6 @@
 {
   "versions": {
-    "model": "ptc-ai-untrained-v1",
+    "model": "ptc-yolo26m-detect-inspect-v1",
     "rules": "ptc-sop-v1",
     "config": "ptc-camera-roi-v1",
     "roi": "ptc-camera-roi-v1",
@@ -9,8 +9,19 @@
   },
   "weightUnit": "kg",
   "weightPattern": "\\d+(?:\\.\\d+)?",
+  "identity": {
+    "mode": "belt_plane",
+    "handoffTtlSeconds": 45,
+    "crossCameraIou": 0.12,
+    "inspectIou": 0.08,
+    "beltMatchDistance": 0.22,
+    "cameraOrder": ["CAM-01", "CAM-02", "CAM-03", "CAM-04"],
+    "allocatorCameras": ["CAM-01", "CAM-02"]
+  },
   "thresholds": {
     "minObservationConfidence": 0.55,
+    "detectMinConfidence": 0.50,
+    "inspectMinConfidence": 0.40,
     "handMinContactSeconds": 2.0,
     "handMinMotion": 0.04,
     "gradingMinSeconds": 0.5,
@@ -22,24 +33,28 @@
   },
   "cameras": {
     "CAM-01": {
+      "role": "detect",
       "inspection": [[0.1, 0.1], [0.7, 0.1], [0.7, 0.85], [0.1, 0.85]],
       "accepted": [[0.7, 0.1], [1.0, 0.1], [1.0, 0.85], [0.7, 0.85]],
       "rejected": [[0.0, 0.1], [0.1, 0.1], [0.1, 0.85], [0.0, 0.85]],
       "scaleDisplay": [[0.75, 0.0], [1.0, 0.0], [1.0, 0.2], [0.75, 0.2]]
     },
     "CAM-02": {
+      "role": "detect",
       "inspection": [[0.1, 0.1], [0.7, 0.1], [0.7, 0.85], [0.1, 0.85]],
       "accepted": [[0.7, 0.1], [1.0, 0.1], [1.0, 0.85], [0.7, 0.85]],
       "rejected": [[0.0, 0.1], [0.1, 0.1], [0.1, 0.85], [0.0, 0.85]],
       "scaleDisplay": [[0.75, 0.0], [1.0, 0.0], [1.0, 0.2], [0.75, 0.2]]
     },
     "CAM-03": {
+      "role": "inspect",
       "inspection": [[0.1, 0.1], [0.7, 0.1], [0.7, 0.85], [0.1, 0.85]],
       "accepted": [[0.7, 0.1], [1.0, 0.1], [1.0, 0.85], [0.7, 0.85]],
       "rejected": [[0.0, 0.1], [0.1, 0.1], [0.1, 0.85], [0.0, 0.85]],
       "scaleDisplay": [[0.75, 0.0], [1.0, 0.0], [1.0, 0.2], [0.75, 0.2]]
     },
     "CAM-04": {
+      "role": "inspect",
       "inspection": [[0.1, 0.1], [0.7, 0.1], [0.7, 0.85], [0.1, 0.85]],
       "accepted": [[0.7, 0.1], [1.0, 0.1], [1.0, 0.85], [0.7, 0.85]],
       "rejected": [[0.0, 0.1], [0.1, 0.1], [0.1, 0.85], [0.0, 0.85]],

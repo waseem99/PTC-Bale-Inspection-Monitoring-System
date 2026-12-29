@@ -1,15 +1,30 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
 import type { Page } from '@playwright/test';
+import { rememberSeededSession, restoreSeededSession } from './seeded-session';
 
 const PASSWORD = process.env.E2E_PASSWORD ?? 'PTC-Demo-2026!';
 
 async function signIn(page: Page) {
+  if (await restoreSeededSession(page, 'supervisor')) {
+    await expect(page.getByRole('heading', { name: 'Overview', exact: true })).toBeVisible();
+    return;
+  }
   await page.goto('/login');
   await page.getByLabel('Username', { exact: true }).fill('supervisor');
   await page.getByLabel('Password', { exact: true }).fill(PASSWORD);
-  await page.getByRole('button', { name: 'Sign in' }).click();
+  const button = page.getByRole('button', { name: 'Sign in' });
+  if (process.env.E2E_SEEDED_STACK === 'true') {
+    const [login] = await Promise.all([
+      page.waitForResponse((response) => response.url() === new URL('/api/auth/login', page.url()).href),
+      button.click(),
+    ]);
+    expect(login.status()).toBe(200);
+  } else {
+    await button.click();
+  }
   await expect(page).toHaveURL(/\/overview$/);
+  await rememberSeededSession(page, 'supervisor');
   await expect(page.getByRole('heading', { name: 'Overview' })).toBeVisible();
 }
 
@@ -82,17 +97,18 @@ test('reports provide authenticated CSV and PDF downloads', async ({ page }) => 
   await expect((await pdfDownload).suggestedFilename()).toMatch(/\.pdf$/);
 });
 
-test('core screens have no critical accessibility violations', async ({ page }) => {
-  await signIn(page);
-  const screens = [
-    { path: '/overview', heading: 'Overview' },
-    { path: '/live', heading: 'Live Monitoring' },
-    { path: '/events', heading: 'Events' },
-    { path: '/health', heading: 'System Health' },
-    { path: '/reports', heading: 'Reports' },
-  ] as const;
+const screens = [
+  { path: '/overview', heading: 'Overview' },
+  { path: '/live', heading: 'Live Monitoring' },
+  { path: '/events', heading: 'Events' },
+  { path: '/health', heading: 'System Health' },
+  { path: '/reports', heading: 'Reports' },
+] as const;
 
-  for (const screen of screens) {
+// Give each Axe scan its own browser context, timeout and failure trace.
+for (const screen of screens) {
+  test(`${screen.path} has no critical accessibility violations`, async ({ page }) => {
+    await signIn(page);
     await page.goto(screen.path, { waitUntil: 'domcontentloaded' });
     await expect(page.getByRole('heading', { name: screen.heading, exact: true })).toBeVisible();
     const results = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa']).analyze();
@@ -100,5 +116,5 @@ test('core screens have no critical accessibility violations', async ({ page }) 
       results.violations.filter((violation) => violation.impact === 'critical'),
       `${screen.path} critical accessibility violations`,
     ).toEqual([]);
-  }
-});
+  });
+}

@@ -95,17 +95,20 @@ export function Link({
   children,
   className,
   ariaCurrent,
+  'aria-label': ariaLabel,
 }: {
   to: string;
   children: ReactNode;
   className?: string;
   ariaCurrent?: 'page' | undefined;
+  'aria-label'?: string;
 }) {
   return (
     <a
       href={to}
       className={className}
       aria-current={ariaCurrent}
+      aria-label={ariaLabel}
       onClick={(event) => {
         if (
           event.defaultPrevented ||

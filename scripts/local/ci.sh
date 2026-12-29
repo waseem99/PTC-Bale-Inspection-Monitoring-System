@@ -27,6 +27,7 @@ cleanup() {
   fi
 }
 trap cleanup EXIT
+trap 'echo "[local-ci] Failed at line $LINENO" >&2' ERR
 
 wait_http() {
   local url="$1" attempts="${2:-120}"
@@ -99,7 +100,7 @@ POSTGRES_USER=ptc_app
 POSTGRES_PASSWORD=$DB_PASSWORD
 DATABASE_URL=postgresql://ptc_app:$DB_PASSWORD@postgres:5432/ptc_bale?schema=public
 SESSION_COOKIE_NAME=ptc_session
-SESSION_TTL_HOURS=720
+SESSION_TTL_HOURS=24
 SESSION_ABSOLUTE_TTL_HOURS=720
 SEED_VIEWER_PASSWORD=$VIEWER_PASSWORD
 SEED_SUPERVISOR_PASSWORD=$SUPERVISOR_PASSWORD
@@ -129,7 +130,8 @@ validate_compose() {
     (.services["edge-spool"].ports == null) and
     (.services.proxy.ports | length == 1) and
     (.services.proxy.ports[0].host_ip == "127.0.0.1") and
-    (.services.api.environment.SESSION_TTL_HOURS == "720") and
+    # Use a shorter idle lifetime in CI so renewal can advance below the absolute cap.
+    (.services.api.environment.SESSION_TTL_HOURS == "24") and
     (.services.api.environment.SESSION_ABSOLUTE_TTL_HOURS == "720") and
     (.networks.backend.internal == true) and
     ((.networks.frontend.internal // false) == false)
@@ -184,9 +186,20 @@ authenticated_checks() {
   jq -e '.schemaVersion == "camera-contract-v1" and (.cameras | length) == 4' \
     "$WORK_ROOT/camera-config.json" >/dev/null
 
-  curl --fail --silent --show-error --cookie "$WORK_ROOT/supervisor.cookies" \
-    "$BASE_URL/api/reports/summary" > "$WORK_ROOT/report-summary.json"
-  jq -e '.generatedAt and (.total >= 257)' "$WORK_ROOT/report-summary.json" >/dev/null
+  # Operational bootstrap starts empty. Wait for the simulator's first four-camera cycle.
+  local report_ready=false
+  for _ in $(seq 1 60); do
+    curl --fail --silent --show-error --cookie "$WORK_ROOT/supervisor.cookies" \
+      "$BASE_URL/api/reports/summary" > "$WORK_ROOT/report-summary.json"
+    if jq -e '.generatedAt and .total == 4 and
+        .outcomes == {"completed":1, "missed":1, "incomplete":1, "unresolved":1}' \
+        "$WORK_ROOT/report-summary.json" >/dev/null; then
+      report_ready=true
+      break
+    fi
+    sleep 2
+  done
+  [[ "$report_ready" == true ]] || fail "Expected exactly one simulator event per outcome"
 
   curl --fail --silent --show-error --cookie "$WORK_ROOT/supervisor.cookies" \
     "$BASE_URL/api/reports/pdf" > "$WORK_ROOT/report.pdf"
@@ -212,11 +225,9 @@ authenticated_checks() {
     --range 0-15 "$BASE_URL$evidence_url" > "$WORK_ROOT/evidence-range.bin"
   [[ "$(wc -c < "$WORK_ROOT/evidence-range.bin")" -eq 16 ]] || fail "Evidence range response is invalid"
 
-  set +e
+  local realtime_status=0
   timeout 5 curl --no-buffer --silent --show-error --cookie "$WORK_ROOT/supervisor.cookies" \
-    "$BASE_URL/api/realtime" > "$WORK_ROOT/realtime.txt"
-  local realtime_status=$?
-  set -e
+    "$BASE_URL/api/realtime" > "$WORK_ROOT/realtime.txt" || realtime_status=$?
   [[ "$realtime_status" -eq 0 || "$realtime_status" -eq 124 ]] || fail "Realtime stream failed"
   grep -Eq 'retry:|event:' "$WORK_ROOT/realtime.txt" || fail "Realtime stream did not initialize"
 }

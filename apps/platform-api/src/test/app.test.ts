@@ -72,7 +72,11 @@ it('serves deterministic summary, cameras, health and paginated events', async (
   expect(summary.status).toBe(200);
   expect(summary.body.total).toBe(257);
   expect((await agent.get('/api/cameras')).body).toHaveLength(4);
-  expect((await agent.get('/api/health')).body).toHaveLength(6);
+  const health = await agent.get('/api/health');
+  expect(health.status).toBe(200);
+  expect(health.body.map((metric: { id: string }) => metric.id).sort()).toEqual([
+    'ai', 'db', 'edge', 'gpu', 'storage',
+  ]);
 
   const events = await agent.get(
     '/api/events?page=2&pageSize=20&outcome=completed&sortBy=timestamp&sortDirection=desc',

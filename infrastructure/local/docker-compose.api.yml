@@ -35,7 +35,8 @@ services:
 
   seed:
     image: ptc-bale-platform-api-build:${API_BUILD_VERSION:-local}
-    command: ["pnpm", "--filter", "@ptc-bale/platform-api", "seed"]
+    # Seeded development / recovery stack only. The workstation uses docker-compose.local.yml.
+    command: ["pnpm", "--filter", "@ptc-bale/platform-api", "seed:fixtures"]
     environment:
       NODE_ENV: development
       DATABASE_URL: postgresql://${POSTGRES_USER:-ptc_app}:${POSTGRES_PASSWORD}@postgres:5432/${POSTGRES_DB:-ptc_bale}?schema=public
@@ -92,7 +93,7 @@ services:
         VITE_ALLOW_DEMO_CREDENTIALS: "false"
         VITE_MOCK_LATENCY_MS: "0"
         VITE_MOCK_FAILURE_RATE: "0"
-        VITE_CAMERA_PREVIEW_MODE: drive
+        VITE_CAMERA_PREVIEW_MODE: ${SEEDED_CAMERA_PREVIEW_MODE:-drive}
     image: ptc-bale-dashboard:${DASHBOARD_BUILD_VERSION:-local-api}
     restart: unless-stopped
     ports:
