@@ -27,6 +27,7 @@ cleanup() {
   fi
 }
 trap cleanup EXIT
+trap 'echo "[local-ci] Failed at line $LINENO" >&2' ERR
 
 wait_http() {
   local url="$1" attempts="${2:-120}"
@@ -99,7 +100,7 @@ POSTGRES_USER=ptc_app
 POSTGRES_PASSWORD=$DB_PASSWORD
 DATABASE_URL=postgresql://ptc_app:$DB_PASSWORD@postgres:5432/ptc_bale?schema=public
 SESSION_COOKIE_NAME=ptc_session
-SESSION_TTL_HOURS=720
+SESSION_TTL_HOURS=24
 SESSION_ABSOLUTE_TTL_HOURS=720
 SEED_VIEWER_PASSWORD=$VIEWER_PASSWORD
 SEED_SUPERVISOR_PASSWORD=$SUPERVISOR_PASSWORD
@@ -184,9 +185,20 @@ authenticated_checks() {
   jq -e '.schemaVersion == "camera-contract-v1" and (.cameras | length) == 4' \
     "$WORK_ROOT/camera-config.json" >/dev/null
 
-  curl --fail --silent --show-error --cookie "$WORK_ROOT/supervisor.cookies" \
-    "$BASE_URL/api/reports/summary" > "$WORK_ROOT/report-summary.json"
-  jq -e '.generatedAt and (.total >= 257)' "$WORK_ROOT/report-summary.json" >/dev/null
+  # Operational bootstrap starts empty. Wait for the simulator's first four-camera cycle.
+  local report_ready=false
+  for _ in $(seq 1 60); do
+    curl --fail --silent --show-error --cookie "$WORK_ROOT/supervisor.cookies" \
+      "$BASE_URL/api/reports/summary" > "$WORK_ROOT/report-summary.json"
+    if jq -e '.generatedAt and .total == 4 and
+        .outcomes == {"completed":1, "missed":1, "incomplete":1, "unresolved":1}' \
+        "$WORK_ROOT/report-summary.json" >/dev/null; then
+      report_ready=true
+      break
+    fi
+    sleep 2
+  done
+  [[ "$report_ready" == true ]] || fail "Expected exactly one simulator event per outcome"
 
   curl --fail --silent --show-error --cookie "$WORK_ROOT/supervisor.cookies" \
     "$BASE_URL/api/reports/pdf" > "$WORK_ROOT/report.pdf"

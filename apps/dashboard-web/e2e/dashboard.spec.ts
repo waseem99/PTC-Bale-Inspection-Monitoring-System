@@ -82,17 +82,18 @@ test('reports provide authenticated CSV and PDF downloads', async ({ page }) => 
   await expect((await pdfDownload).suggestedFilename()).toMatch(/\.pdf$/);
 });
 
-test('core screens have no critical accessibility violations', async ({ page }) => {
-  await signIn(page);
-  const screens = [
-    { path: '/overview', heading: 'Overview' },
-    { path: '/live', heading: 'Live Monitoring' },
-    { path: '/events', heading: 'Events' },
-    { path: '/health', heading: 'System Health' },
-    { path: '/reports', heading: 'Reports' },
-  ] as const;
+const screens = [
+  { path: '/overview', heading: 'Overview' },
+  { path: '/live', heading: 'Live Monitoring' },
+  { path: '/events', heading: 'Events' },
+  { path: '/health', heading: 'System Health' },
+  { path: '/reports', heading: 'Reports' },
+] as const;
 
-  for (const screen of screens) {
+// Give each Axe scan its own browser context, timeout and failure trace.
+for (const screen of screens) {
+  test(`${screen.path} has no critical accessibility violations`, async ({ page }) => {
+    await signIn(page);
     await page.goto(screen.path, { waitUntil: 'domcontentloaded' });
     await expect(page.getByRole('heading', { name: screen.heading, exact: true })).toBeVisible();
     const results = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa']).analyze();
@@ -100,5 +101,5 @@ test('core screens have no critical accessibility violations', async ({ page }) 
       results.violations.filter((violation) => violation.impact === 'critical'),
       `${screen.path} critical accessibility violations`,
     ).toEqual([]);
-  }
-});
+  });
+}

@@ -31,6 +31,7 @@ cleanup() {
   docker network rm "$NETWORK_NAME" >/dev/null 2>&1 || true
 }
 trap cleanup EXIT
+trap 'echo "Separated PostgreSQL certification failed at line $LINENO" >&2' ERR
 
 require_command() {
   command -v "$1" >/dev/null 2>&1 || { echo "Missing required command: $1" >&2; exit 1; }
@@ -57,11 +58,18 @@ if [[ -n "$(docker port "$DB_CONTAINER" 2>/dev/null)" ]]; then
   exit 1
 fi
 
-for _ in $(seq 1 60); do
-  if docker exec "$DB_CONTAINER" pg_isready -U "$DB_USER" -d "$DB_NAME" >/dev/null 2>&1; then break; fi
-  sleep 1
-done
-docker exec "$DB_CONTAINER" pg_isready -U "$DB_USER" -d "$DB_NAME" >/dev/null
+# The temporary init server accepts Unix socket probes before the final TCP server starts.
+wait_for_database() {
+  for _ in $(seq 1 60); do
+    if docker exec "$DB_CONTAINER" pg_isready -h "$DB_HOST" -U "$DB_USER" -d "$DB_NAME" >/dev/null 2>&1; then
+      return 0
+    fi
+    sleep 1
+  done
+  echo "PostgreSQL did not become ready on the isolated network" >&2
+  return 1
+}
+wait_for_database
 
 echo "Building API certification images..."
 docker build --target build -t ptc-api-cert-build -f apps/platform-api/Dockerfile . >/dev/null
@@ -230,9 +238,9 @@ HTTP_CODE="$(curl -sS --max-time 15 -o "$ARTIFACT_DIR/readyz-disconnected.json" 
 jq -e '.status == "not-ready" and .database == "disconnected"' "$ARTIFACT_DIR/readyz-disconnected.json" >/dev/null
 
 docker start "$DB_CONTAINER" >/dev/null
+wait_for_database
 for _ in $(seq 1 60); do
-  if docker exec "$DB_CONTAINER" pg_isready -U "$DB_USER" -d "$DB_NAME" >/dev/null 2>&1 \
-    && curl -fsS http://127.0.0.1:4000/readyz > "$ARTIFACT_DIR/readyz-recovered.json" 2>/dev/null; then break; fi
+  if curl -fsS http://127.0.0.1:4000/readyz > "$ARTIFACT_DIR/readyz-recovered.json" 2>/dev/null; then break; fi
   sleep 1
 done
 jq -e '.status == "ready" and .database == "connected"' "$ARTIFACT_DIR/readyz-recovered.json" >/dev/null

@@ -18,6 +18,7 @@
     "db:migrate:deploy": "prisma migrate deploy",
     "db:migrate:dev": "prisma migrate dev",
     "seed": "tsx src/seed.ts seed",
+    "seed:fixtures": "tsx src/seed.ts fixtures",
     "seed:reset": "tsx src/seed.ts reset",
     "seed:status": "tsx src/seed.ts status",
     "check": "pnpm lint && pnpm typecheck && pnpm test && pnpm build"

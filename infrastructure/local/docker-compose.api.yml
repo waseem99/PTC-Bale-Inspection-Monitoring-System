@@ -35,7 +35,8 @@ services:
 
   seed:
     image: ptc-bale-platform-api-build:${API_BUILD_VERSION:-local}
-    command: ["pnpm", "--filter", "@ptc-bale/platform-api", "seed"]
+    # Seeded development / recovery stack only. The workstation uses docker-compose.local.yml.
+    command: ["pnpm", "--filter", "@ptc-bale/platform-api", "seed:fixtures"]
     environment:
       NODE_ENV: development
       DATABASE_URL: postgresql://${POSTGRES_USER:-ptc_app}:${POSTGRES_PASSWORD}@postgres:5432/${POSTGRES_DB:-ptc_bale}?schema=public
