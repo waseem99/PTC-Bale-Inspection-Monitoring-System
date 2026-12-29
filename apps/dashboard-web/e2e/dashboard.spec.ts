@@ -13,7 +13,16 @@ async function signIn(page: Page) {
   await page.goto('/login');
   await page.getByLabel('Username', { exact: true }).fill('supervisor');
   await page.getByLabel('Password', { exact: true }).fill(PASSWORD);
-  await page.getByRole('button', { name: 'Sign in' }).click();
+  const button = page.getByRole('button', { name: 'Sign in' });
+  if (process.env.E2E_SEEDED_STACK === 'true') {
+    const [login] = await Promise.all([
+      page.waitForResponse((response) => response.url() === new URL('/api/auth/login', page.url()).href),
+      button.click(),
+    ]);
+    expect(login.status()).toBe(200);
+  } else {
+    await button.click();
+  }
   await expect(page).toHaveURL(/\/overview$/);
   await rememberSeededSession(page, 'supervisor');
   await expect(page.getByRole('heading', { name: 'Overview' })).toBeVisible();

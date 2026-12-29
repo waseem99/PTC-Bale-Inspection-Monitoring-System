@@ -72,7 +72,11 @@ async function signIn(page: Page, role: Role, fresh = false): Promise<void> {
   await expectDeploymentReady(page);
   await page.getByLabel('Username', { exact: true }).fill(usernames[role]);
   await page.getByLabel('Password', { exact: true }).fill(passwordFor(role));
-  await page.getByRole('button', { name: 'Sign in' }).click();
+  const [login] = await Promise.all([
+    page.waitForResponse((response) => response.url() === new URL('/api/auth/login', page.url()).href),
+    page.getByRole('button', { name: 'Sign in' }).click(),
+  ]);
+  expect(login.status()).toBe(200);
   await expect(page).toHaveURL(/\/overview$/);
   await rememberSeededSession(page, role);
   await expect(page.getByRole('heading', { name: 'Overview', exact: true })).toBeVisible();
@@ -166,7 +170,9 @@ test.describe('Codistan deployed browser acceptance', () => {
     await page.getByRole('button', { name: /Outcome/ }).click();
     await expect(page).toHaveURL(/sortBy=outcome/);
 
-    await page.goto(`/events/${encodeURIComponent(EVENT_ID)}`);
+    await page.getByPlaceholder('Search event ID, camera, zone or reason').fill(EVENT_ID);
+    await expect(page).toHaveURL(new RegExp(`search=${EVENT_ID}`));
+    await page.getByRole('link', { name: `Open ${EVENT_ID}`, exact: true }).click();
     await expect(page.getByRole('heading', { name: EVENT_ID })).toBeVisible();
     await page.goBack();
     await expect(page).toHaveURL(/\/events/);
@@ -209,7 +215,8 @@ test.describe('Codistan deployed browser acceptance', () => {
     await expect(page.getByRole('heading', { name: 'Recorded review history' })).toBeVisible();
     await expect(page.getByText(/filesystem|storage path|postgresql:\/\/|rtsp:\/\//i)).toHaveCount(0);
 
-    await page.goto('/reports');
+    await page.getByRole('link', { name: 'Reports', exact: true }).click();
+    await expect(page).toHaveURL(/\/reports$/);
     await expect(page.getByRole('heading', { name: 'Reports', exact: true })).toBeVisible();
 
     const csvPromise = page.waitForEvent('download');

@@ -80,13 +80,27 @@ export const certificationApi = {
     if (runtime.dataMode === 'mock') return () => undefined;
     const evidencePolling = window.setInterval(() => onUpdate('evidence-update'), 10_000);
     if (typeof EventSource === 'undefined') return () => window.clearInterval(evidencePolling);
-    const source = new EventSource(`${runtime.apiBaseUrl}/realtime`, { withCredentials: true });
-    for (const type of ['inspection-event', 'health-update', 'evidence-update']) {
-      source.addEventListener(type, () => onUpdate(type));
-    }
+    // A full navigation can suspend the document without unmounting React.
+    let source: EventSource | undefined;
+    const connect = () => {
+      if (source) return;
+      source = new EventSource(`${runtime.apiBaseUrl}/realtime`, { withCredentials: true });
+      for (const type of ['inspection-event', 'health-update', 'evidence-update']) {
+        source.addEventListener(type, () => onUpdate(type));
+      }
+    };
+    const disconnect = () => {
+      source?.close();
+      source = undefined;
+    };
+    connect();
+    window.addEventListener('pagehide', disconnect);
+    window.addEventListener('pageshow', connect);
     return () => {
+      window.removeEventListener('pagehide', disconnect);
+      window.removeEventListener('pageshow', connect);
       window.clearInterval(evidencePolling);
-      source.close();
+      disconnect();
     };
   },
 };
