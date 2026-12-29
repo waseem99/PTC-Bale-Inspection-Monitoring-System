@@ -93,7 +93,7 @@ services:
         VITE_ALLOW_DEMO_CREDENTIALS: "false"
         VITE_MOCK_LATENCY_MS: "0"
         VITE_MOCK_FAILURE_RATE: "0"
-        VITE_CAMERA_PREVIEW_MODE: drive
+        VITE_CAMERA_PREVIEW_MODE: ${SEEDED_CAMERA_PREVIEW_MODE:-drive}
     image: ptc-bale-dashboard:${DASHBOARD_BUILD_VERSION:-local-api}
     restart: unless-stopped
     ports:

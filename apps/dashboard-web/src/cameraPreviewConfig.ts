@@ -1,5 +1,5 @@
 type PreviewEnvironment = {
-  VITE_CAMERA_PREVIEW_MODE?: 'drive' | 'local' | 'live';
+  VITE_CAMERA_PREVIEW_MODE?: 'drive' | 'local' | 'local-webm' | 'live';
 };
 
 export type CameraPreviewSource = {
@@ -45,10 +45,10 @@ function googleDrivePreviewUrl(value: string): string | undefined {
   }
 }
 
-function selectedPreviewMode(environment?: PreviewEnvironment): 'drive' | 'local' | 'live' {
+function selectedPreviewMode(environment?: PreviewEnvironment): 'drive' | 'local' | 'local-webm' | 'live' {
   const configured = environment?.VITE_CAMERA_PREVIEW_MODE ?? import.meta.env.VITE_CAMERA_PREVIEW_MODE;
   if (configured === 'live') return 'live';
-  if (configured === 'local') return 'local';
+  if (configured === 'local' || configured === 'local-webm') return configured;
   return 'drive';
 }
 
@@ -58,8 +58,9 @@ export function resolveCameraPreviewSource(cameraId: string, environment?: Previ
     const live = livePreviewByCamera[cameraId];
     return live ? { url: live, kind: 'mjpeg', origin: 'live-ai' } : undefined;
   }
-  if (mode === 'local') {
-    const localDefault = localPreviewByCamera[cameraId];
+  if (mode === 'local' || mode === 'local-webm') {
+    const path = localPreviewByCamera[cameraId];
+    const localDefault = mode === 'local-webm' ? path?.replace(/\.mp4$/, '.webm') : path;
     return localDefault ? { url: localDefault, kind: 'video', origin: 'local-default' } : undefined;
   }
 

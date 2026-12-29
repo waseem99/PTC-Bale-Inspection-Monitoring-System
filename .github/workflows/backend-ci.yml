@@ -250,6 +250,7 @@ jobs:
         run: |
           cat > infrastructure/local/.env <<'EOF'
           DASHBOARD_PORT=8080
+          SEEDED_CAMERA_PREVIEW_MODE=local-webm
           API_BUILD_VERSION=ci-live-postgres
           DASHBOARD_BUILD_VERSION=ci-live-postgres
           ALLOWED_ORIGINS=http://localhost:8080,http://127.0.0.1:8080
@@ -260,6 +261,20 @@ jobs:
           SEED_SUPERVISOR_PASSWORD=CI-Live-API-Password-2026!
           SEED_ADMIN_PASSWORD=CI-Live-API-Password-2026!
           EOF
+      - name: Generate four silent camera test patterns for isolated browser checks
+        shell: bash
+        run: |
+          set -euo pipefail
+          if ! command -v ffmpeg >/dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y --no-install-recommends ffmpeg
+          fi
+          mkdir -p apps/dashboard-web/public/media
+          for camera in 1 2 3 4; do
+            ffmpeg -nostdin -loglevel error -f lavfi -i "testsrc2=size=320x180:rate=8" \
+              -vf "hue=h=$((camera * 65))" -t 6 -an -c:v libvpx-vp9 -deadline realtime -cpu-used 8 \
+              -pix_fmt yuv420p "apps/dashboard-web/public/media/camera-0$camera.webm"
+          done
       - name: Start dashboard, API and PostgreSQL
         run: docker compose --env-file infrastructure/local/.env --file infrastructure/local/docker-compose.api.yml up --build --detach
       - name: Wait for same-origin readiness

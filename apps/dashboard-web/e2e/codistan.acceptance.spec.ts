@@ -156,6 +156,13 @@ test.describe('Codistan deployed browser acceptance', () => {
     await expect(page.getByLabel('Inspection key performance indicators')).toBeVisible();
     await page.getByRole('link', { name: 'Live Monitoring', exact: true }).click();
     await expect(page.getByRole('heading', { name: 'Live Monitoring', exact: true })).toBeVisible();
+    if (process.env.E2E_SEEDED_STACK === 'true') {
+      const feeds = page.locator('.live-camera-grid video');
+      await expect(feeds).toHaveCount(4);
+      await expect.poll(() => feeds.evaluateAll((elements) => elements.filter((element) =>
+        element instanceof HTMLVideoElement && element.videoWidth > 0 && element.currentTime > 0 && !element.paused,
+      ).length)).toBe(4);
+    }
 
     await page.getByRole('link', { name: 'Events', exact: true }).click();
     await expect(page.getByRole('table')).toBeVisible();
